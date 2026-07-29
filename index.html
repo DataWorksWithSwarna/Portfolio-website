@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swarna-Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="nav-wrap">
+  <nav class="nav">
+    <a href="#hero" class="logo">Swarna<span>.</span>Puneeth</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#why">Why Me</a></li>
+      <li><a href="#stack">Stack</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#beyond">Beyond</a></li>
+      <li><a href="#resume">Resume</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Let's talk</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </nav>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <div class="aurora">
+    <div class="blob" style="width:420px;height:420px;background:var(--violet);top:-100px;left:-80px;"></div>
+    <div class="blob" style="width:360px;height:360px;background:var(--mint);bottom:-60px;right:-60px;animation-delay:-8s;"></div>
+    <div class="blob" style="width:280px;height:280px;background:var(--coral);top:40%;left:55%;opacity:0.25;animation-delay:-4s;"></div>
+  </div>
+  <div class="hero-inner glass reveal">
+    <div class="hero-tag"><span class="status-dot"></span> Available for frontend, UI/UX, and web + mobile app development roles</div>
+    <h1>The internet had <br><em>enough boring portfolios.</em> So I built this instead.</h1>
+    <p class="lede">I don't just build websites, I build reasons to keep scrolling. Less buzzwords, More building.</p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">View my work</a>
+      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><b>3+</b><span>Years of experience</span></div>
+      <div class="stat"><b>30+</b><span>Projects launched</span></div>
+      <div class="stat"><b>10</b><span>Teams collaborated with</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="section-head reveal">
+    <div class="eyebrow">About</div>
+    <h2>The short version of a long story.</h2>
+  </div>
+  <div class="about-grid glass reveal">
+    <img src="assets/hero.jpeg" alt="Swarna Puneeth" class="about-img">
+    <div class="about-text">
+      <p>I started building things because I wanted to fix a slow, clunky tool at my first internship and never really stopped. Since then I've worked across <strong>early-stage startups and mid-size product teams</strong>, usually as the person who can move between frontend polish and backend architecture without losing momentum.</p>
+      <p>I care about software that feels obvious to use and code that's easy for the next person to change. My approach is simple: understand the real problem first, ship something small and working, then iterate with the people who'll actually use it.</p>
+      <p>Outside of client work, I do video editing, graphic designing, branding and write scripts for short films.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY HIRE ME ================= -->
+<section id="why">
+  <div class="section-head reveal">
+    <div class="eyebrow">Why hire me</div>
+    <h2>What you actually get when we work together.</h2>
+    <p>Less about buzzwords, more about how the work actually goes.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card glass reveal">
+      <div class="why-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></div>
+      <h3>Reliable delivery</h3>
+      <p>Clear estimates, steady updates, and work that lands on the date I said it would — not "soon."</p>
+    </div>
+    <div class="why-card glass reveal">
+      <div class="why-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2.5 2.5"/></svg></div>
+      <h3>Problem-first thinking</h3>
+      <p>I ask why before how. Half my job is making sure we're building the right thing at all.</p>
+    </div>
+    <div class="why-card glass reveal">
+      <div class="why-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v12H7l-3 4V4z"/></svg></div>
+      <h3>Full-stack web and mobile app dev fluency</h3>
+      <p>From interface to infrastructure, I can carry a feature the whole way without handoff friction.</p>
+    </div>
+    <div class="why-card glass reveal">
+      <div class="why-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 12h8M8 8h8M8 16h5"/></svg></div>
+      <h3>Communication that scales</h3>
+      <p>Async-friendly, documentation-minded, and comfortable pushing back on a bad idea early.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TECH STACK ================= -->
+<section id="stack">
+  <div class="section-head reveal">
+    <div class="eyebrow">Tech stack</div>
+    <h2>Tools I reach for most.</h2>
+  </div>
+  <div class="stack-grid">
+    <div class="stack-card glass reveal">
+      <h3>Frontend</h3>
+      <div class="chip-row">
+        <span class="chip">React</span><span class="chip">Redux</span><span class="chip">Next.js</span><span class="chip">Tailwind CSS</span><span class="chip">Framer Motion</span><span class="chip">Bootstrap</span>
+      </div>
+    </div>
+    <div class="stack-card glass reveal">
+      <h3>Backend</h3>
+      <div class="chip-row">
+        <span class="chip">Node.js</span><span class="chip">Django</span><span class="chip">RESTful API Design & Integration</span><span class="chip">JWT / Authentication
+Systems</span>
+      </div>
+    </div>
+    <div class="stack-card glass reveal">
+      <h3>Mobile App Development</h3>
+      <div class="chip-row">
+        <span class="chip">React Native</span><span class="chip">Flutter</span>
+      </div>
+    </div>
+    <div class="stack-card glass reveal">
+      <h3>Database & Other Tools</h3>
+      <div class="chip-row">
+        <span class="chip">Git</span><span class="chip">Figma</span><span class="chip">SQL</span><span class="chip">VS Code</span><span class="chip">Postman</span><span class="chip">PostgreSQL </span><span class="chip">MongoDB</span><span class="chip">Firebase</span><span class="chip">AWS</span>
+      </div>
+    </div>
+    <div class="stack-card glass reveal">
+      <h3>Languages</h3>
+      <div class="chip-row">
+        <span class="chip">JavaScript</span><span class="chip">html/css</span><span class="chip">Python</span><span class="chip">SQL</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects">
+  <div class="section-head reveal">
+    <div class="eyebrow">Projects</div>
+    <h2>A few things I'm proud of.</h2>
+  </div>
+  <div class="project-grid">
+    <div class="project-card glass reveal">
+      <div class="project-visual">
+        <img src="assets/Zarnave Haven 1.png" alt="E-com Website">
+      </div>
+      <div class="project-body">
+        <h3>E-com Website</h3>
+        <p>Designed and developed a full-stack business website using Django and
+PostgreSQL.</p>
+        <div class="project-tags">
+          <span class="chip">Django</span><span class="chip">PostgreSQL</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/DataWorksWithSwarna/Web_Development">Github Repo →</a>
+        </div>
+      </div>
+    </div>
+    <div class="project-card glass reveal">
+      <div class="project-visual" style="background:linear-gradient(135deg,#35e8c1,#0f8f74);">
+        <img src="assets/Aurum1.png" alt="Business Web App">
+      </div>
+      <div class="project-body">
+        <h3>Business Web App</h3>
+        <p>Developed a business website to showcase their services with dynamic subscription
+listings and user authentication.</p>
+        <div class="project-tags">
+          <span class="chip">Django</span><span class="chip">SQLite</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/DataWorksWithSwarna/Business_webapp">Github Repo →</a>
+        </div>
+      </div>
+    </div>
+    <div class="project-card glass reveal">
+      <div class="project-visual" style="background:linear-gradient(135deg,#ff8b6b,#a13a2b);">
+        <img src="assets/mob app.png" alt="Post - Booking Assistance Mobile App">
+      </div>
+      <div class="project-body">
+        <h3>Post - Booking Assistance Mobile App</h3>
+        <p>Built a responsive mobile application for estate booking in Sakleshpura, along with
+post-booking assistance using FlutterFlow.</p>
+        <div class="project-tags">
+          <span class="chip">Flutter</span><span class="chip">MongoDB</span><span class="chip">AWS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience">
+  <div class="section-head reveal">
+    <div class="eyebrow">Experience</div>
+    <h2>Where I've worked.</h2>
+  </div>
+  <div class="timeline">
+    <div class="tl-item reveal">
+      <div class="tl-card glass">
+        <div class="tl-head"><h3>Freelance Web and Mobile App Developer</h3><span class="tl-period">2025 — Present</span></div>
+        <div class="tl-company">Upwork</div>
+        <p>Designed and developed custom websites for small businesses and startups using
+Django, HTML, CSS, and JavaScript, and built a cross-platform mobile app using
+FlutterFlow for an estate booking client, including post-booking support features.</p>
+      </div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-card glass">
+        <div class="tl-head"><h3>Web Developer</h3><span class="tl-period">2022 — 2025</span></div>
+        <div class="tl-company">WebCentral</div>
+        <p>Developed and maintained scalable full-stack web applications using Django,
+Node.js, React.js, PostgreSQL, and MySQL, delivering secure and high
+performance solutions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BEYOND CODING (cinematic) ================= -->
+<section class="cinematic" id="beyond">
+  <div class="cinematic-intro reveal">
+    <div class="eyebrow">Beyond coding</div>
+    <h2>Life happens outside the editor too.</h2>
+    <p>A few of the things that keep me curious and, honestly, better at my actual job.</p>
+  </div>
+  <div class="film-strip">
+    <div class="frame reveal" style="background:linear-gradient(160deg,#3a2b6e,#0a0a0f 75%);">
+      <img src="assets/script.jpeg" alt="Film Reel">
+      <div class="frame-content">
+        <h3>Movie script writing</h3>
+        <p>I spend weekends with a cup of coffee and a notebook, crafting stories that never make it to the big screen.</p>
+      </div>
+    </div>
+    <div class="frame reveal" style="background:linear-gradient(160deg,#0f6e5a,#0a0a0f 75%);">
+      <img src="assets/design.jpeg" alt="Graphic Design">
+      <div class="frame-content">
+        <h3>Graphic Design</h3>
+        <p>I enjoy creating visual identities and marketing materials that help brands stand out in a crowded marketplace.</p>
+      </div>
+    </div>
+    <div class="frame reveal" style="background:linear-gradient(160deg,#8f3a2b,#0a0a0f 75%);">
+      <img src="assets/dp.png" alt="Mountaineering">
+      <div class="frame-content">
+        <h3>Slow ascents</h3>
+        <p>One long trail each year, no phone signal, and a stubborn refusal to take the chairlift down.</p>
+      </div>
+    </div>
+    <div class="frame reveal" style="background:linear-gradient(160deg,#2b4e8f,#0a0a0f 75%);">
+      <img src="assets/social.jpeg" alt="Content Creation">
+      <div class="frame-content">
+        <h3>Content Creation</h3>
+        <p>I create engaging content for social media platforms to help brands connect with their audience and build a strong online presence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= RESUME ================= -->
+<section id="resume">
+  <div class="resume-card glass reveal">
+    <div class="resume-left">
+      <div class="resume-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+      </div>
+      <div>
+        <h3>Want the full breakdown?</h3>
+        <p>Roles, tools, and a bit more detail than the sections above.</p>
+      </div>
+    </div>
+    <a href="Portfolio_Website\resume.pdf" class="btn btn-primary" download>Download résumé (PDF)</a>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="section-head reveal">
+    <div class="eyebrow">Contact</div>
+    <h2>Let's build something together.</h2>
+  </div>
+    <div class="contact-info glass reveal">
+      <div>
+        <p>You can reachout to me via Email. I usually reply within a day.</p>
+        <div class="contact-list">
+          <a href="mailto:swarna.jst9@gmail.com"><span class="ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg></span> swarna.jst9@gmail.com</a>
+          <a href="#"><span class="ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M2 12h20"/></svg></span> Based in Bangalore, India</a>
+        </div>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/DataWorksWithSwarna" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.5c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.1.39-2 1.03-2.7-.1-.25-.45-1.28.1-2.67 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.9-1.3 2.75-1.02 2.75-1.02.55 1.4.2 2.42.1 2.67.64.7 1.03 1.6 1.03 2.7 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
+        <a href="https://www.linkedin.com/in/swarna-p-b112b4374" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM3.5 8.5h3.9V21H3.5V8.5zM10 8.5h3.7v1.7h.05c.52-.95 1.78-1.95 3.66-1.95 3.92 0 4.64 2.4 4.64 5.53V21h-3.9v-5.6c0-1.34-.02-3.06-1.86-3.06-1.87 0-2.16 1.46-2.16 2.97V21H10V8.5z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Swarna Puneeth. Built with care, coffee, cats, and one too many browser tabs.
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
