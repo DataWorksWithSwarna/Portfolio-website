@@ -166,12 +166,81 @@
   }
 
   /* ---------- Hero ---------- */
-  .hero{
-    min-height:100vh;
-    display:flex;
-    align-items:center;
-    padding-top:140px;
+  /* ================= HERO NEBULA ================= */
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #08090d;
+}
+
+/* Nebula image */
+.nebula-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+
+  background-image: url("../assets/nebula.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  transform: scale(1.03);
+
+  animation: nebulaDrift 20s ease-in-out infinite alternate;
+}
+
+/* Dark layer for text readability */
+.nebula-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  background:
+    radial-gradient(
+      circle at 50% 45%,
+      rgba(0, 0, 0, 0.05) 0%,
+      rgba(0, 0, 0, 0.30) 55%,
+      rgba(0, 0, 0, 0.72) 100%
+    );
+
+  pointer-events: none;
+}
+
+/* Your existing aurora/glows */
+.hero .aurora {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+
+  pointer-events: none;
+  overflow: hidden;
+
+  opacity: 0.25;
+}
+
+/* Keep content above everything */
+.hero-inner {
+  position: relative;
+  z-index: 3;
+}
+
+/* Very subtle cinematic movement */
+@keyframes nebulaDrift {
+  from {
+    transform: scale(1.03) translate3d(0, 0, 0);
   }
+
+  to {
+    transform: scale(1.08) translate3d(-10px, -6px, 0);
+  }
+}
   .hero-inner{
     padding:56px;
     display:flex;
