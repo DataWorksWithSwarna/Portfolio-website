@@ -38,14 +38,24 @@
     </nav>
   </div>
 
+  <!-- ===== GLOBAL BACKGROUND (fixed behind everything) ===== -->
+  <div class="site-bg" aria-hidden="true">
+    <div class="nebula-bg"></div>
+    <div class="nebula-overlay"></div>
+
+    <div class="aurora">
+      <div class="blob" style="width:420px;height:420px;background:var(--violet);top:-100px;left:-80px;"></div>
+      <div class="blob"
+        style="width:360px;height:360px;background:var(--mint);bottom:-60px;right:-60px;animation-delay:-8s;"></div>
+      <div class="blob"
+        style="width:280px;height:280px;background:var(--coral);top:40%;left:55%;opacity:0.15;animation-delay:-4s;">
+      </div>
+    </div>
+  </div>
+
   <!-- ================= HERO ================= -->
   <section class="hero" id="hero">
 
-    <!-- Nebula Background -->
-    <div class="nebula-bg"></div>
-
-    <!-- Dark readability overlay -->
-    <div class="nebula-overlay"></div>
 
     <!-- Optional ambient glow -->
     <div class="aurora">
@@ -351,8 +361,9 @@
         </div>
         <div class="project-body">
           <h3>E-com Website</h3>
-          <p>Designed and developed a full-stack business website using Django and
-            PostgreSQL.</p>
+          <p>Small businesses often depend on manual orders over calls and chats, which is slow and error prone.
+            I built a full-stack online store with Django and PostgreSQL so customers can browse products and
+            place orders, while the owner manages everything from one place.</p>
           <div class="project-tags">
             <span class="chip">Django</span><span class="chip">PostgreSQL</span>
           </div>
@@ -367,8 +378,9 @@
         </div>
         <div class="project-body">
           <h3>Business Web App</h3>
-          <p>Developed a business website to showcase their services with dynamic subscription
-            listings and user authentication.</p>
+          <p>The business had no clear way to present its services or manage recurring customers. I developed a
+            website with dynamic subscription listings and secure user authentication, so customers can explore
+            plans and sign up on their own.</p>
           <div class="project-tags">
             <span class="chip">Django</span><span class="chip">SQLite</span>
           </div>
@@ -405,12 +417,9 @@
         <div class="project-body">
           <h3>Data Analytics & Power BI Dashboards</h3>
 
-          <p>
-            An overview of my data analytics work, showcasing interactive
-            Power BI dashboards, KPI tracking, data visualization, and
-            business performance insights. I use data to identify trends,
-            monitor performance, and support informed business decisions.
-          </p>
+          <p>Business data sitting in scattered spreadsheets makes it hard to see what's working. I turn raw data
+            into interactive Power BI dashboards with KPI tracking, so teams can spot trends quickly and make
+            decisions based on evidence instead of guesswork.</p>
 
           <div class="project-tags">
             <span class="chip">Power BI</span>
@@ -419,6 +428,9 @@
             <span class="chip">Excel</span>
             <span class="chip">Data Visualization</span>
             <span class="chip">KPI Analysis</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/DataWorksWithSwarna/Ecommerce-Business-Project">Github Repo →</a>
           </div>
         </div>
 
@@ -429,10 +441,14 @@
         </div>
         <div class="project-body">
           <h3>Post - Booking Assistance Mobile App</h3>
-          <p>Built a responsive mobile application for estate booking in Sakleshpura, along with
-            post-booking assistance using FlutterFlow.</p>
+          <p>Estate bookings in Sakleshpura were handled manually, and guests had little support once they had booked. I
+            built a mobile app with FlutterFlow that handles bookings and provides post-booking assistance in one place,
+            making the guest experience smoother for both sides.</p>
           <div class="project-tags">
             <span class="chip">Flutter</span><span class="chip">MongoDB</span><span class="chip">AWS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/DataWorksWithSwarna/Cloudalley_backend">Github Repo →</a>
           </div>
         </div>
       </div>
@@ -451,8 +467,22 @@
           <div class="tl-head">
             <h3>Freelance Data Analyst</h3><span class="tl-period">2025 — Present</span>
           </div>
-          <div class="tl-company">Upwork</div>
-          <p>Worked as a Freelance Data Analyst, collecting, cleaning, and analyzing datasets using Python, SQL, and Excel to uncover trends and actionable business insights. Developed Power BI dashboards and visual reports to track KPIs, monitor performance, and support data-driven decision-making. Conducted exploratory data analysis and translated findings into clear, practical recommendations for business improvement.</p>
+          <div class="tl-company">Upwork / Freelance work</div>
+          <p>Working as a Freelance Data Analyst and Web and Mobile app developer, my responsibilities are diverse and encompass a range of tasks aimed at leveraging data to drive business insights and building functional web and mobile applications. My key responsibilities included:
+          <ul>
+            <li>Collected, cleaned, and analyzed datasets using Python, SQL, and Excel to uncover trends and actionable insights.</li>
+            <li>Built interactive Power BI dashboards and visual reports to track KPIs and monitor business performance.
+            </li>
+            <li>Conducted exploratory data analysis and translate findings into clear, practical recommendations.</li>
+            <li>Supported data-driven decision-making by presenting insights in a form non-technical teams can act on.
+            </li>
+            <li>Designed and developed full-stack business websites using Django, with PostgreSQL or SQLite databases.</li>
+            <li>Implemented user authentication, dynamic subscription listings, and admin-managed content.</li>
+            <li>Built responsive mobile apps with FlutterFlow, including booking and post-booking assistance features.
+            </li>
+            <li>Worked with clients to understand their requirements and deliver working, deployable solutions.</li>
+          </ul>
+          </p>
         </div>
       </div>
       <div class="tl-item reveal">
@@ -461,9 +491,12 @@
             <h3>Web Developer</h3><span class="tl-period">2022 — 2025</span>
           </div>
           <div class="tl-company">WebCentral</div>
-          <p>Developed and maintained scalable full-stack web applications using Django,
-            Node.js, React.js, PostgreSQL, and MySQL, delivering secure and high
-            performance solutions.</p>
+          <p>As a web developer my responsibilities included:</p>
+          <p>Developed and maintained scalable full-stack web applications using Django, Node.js, React.js, PostgreSQL, and MySQL, delivering secure and high performance solutions.</p>
+          <p>Collaborated with cross-functional teams to gather requirements, design user interfaces, and implement features that met business needs.</p>
+          <p>Implemented responsive design principles to ensure applications were accessible and user-friendly across various devices and browsers.</p>
+          <p>Optimized application performance through code reviews, database indexing, and caching strategies.</p>
+          <p>Integrated third-party APIs and services to enhance application functionality and streamline workflows.</p>
         </div>
       </div>
     </div>
