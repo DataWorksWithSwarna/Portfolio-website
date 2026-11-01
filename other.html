@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Deep Blue Dive</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/other.css">
+</head>
+
+<body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <linearGradient id="jg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#d6fffb" />
+                <stop offset=".5" stop-color="#58f2ea" />
+                <stop offset="1" stop-color="#1aa7c4" />
+            </linearGradient>
+            <linearGradient id="jp" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ffd0e0" />
+                <stop offset="1" stop-color="#d86f9a" />
+            </linearGradient>
+            <linearGradient id="suit" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#2a5878" />
+                <stop offset=".45" stop-color="#0b1f33" />
+                <stop offset="1" stop-color="#03080f" />
+            </linearGradient>
+            <linearGradient id="tank" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#d8fffb" />
+                <stop offset=".35" stop-color="#4df5ea" />
+                <stop offset="1" stop-color="#0a7f8f" />
+            </linearGradient>
+            <linearGradient id="fin" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#0d2a40" />
+                <stop offset="1" stop-color="#030a12" />
+            </linearGradient>
+            <linearGradient id="rbk" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#0b4766" />
+                <stop offset="1" stop-color="#04182b" />
+            </linearGradient>
+            <linearGradient id="kelp" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#3fcf9a" />
+                <stop offset="1" stop-color="#0b4a3b" />
+            </linearGradient>
+            <linearGradient id="fan" x1="0" y1="1" x2="0" y2="0">
+                <stop offset="0" stop-color="#a2307a" />
+                <stop offset="1" stop-color="#ff8cc0" />
+            </linearGradient>
+            <linearGradient id="cbp" x1="0" y1="1" x2="0" y2="0">
+                <stop offset="0" stop-color="#4a2386" />
+                <stop offset="1" stop-color="#c58cf5" />
+            </linearGradient>
+            <linearGradient id="cbt" x1="0" y1="1" x2="0" y2="0">
+                <stop offset="0" stop-color="#0e7d86" />
+                <stop offset="1" stop-color="#6ffcd2" />
+            </linearGradient>
+            <linearGradient id="tube" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#0b4a63" />
+                <stop offset=".4" stop-color="#4fd0e0" />
+                <stop offset="1" stop-color="#0b4a63" />
+            </linearGradient>
+            <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#1d5f78" />
+                <stop offset="1" stop-color="#05243b" />
+            </linearGradient>
+            <radialGradient id="brain" cx=".4" cy=".3" r=".8">
+                <stop offset="0" stop-color="#ffc58a" />
+                <stop offset=".5" stop-color="#d9602a" />
+                <stop offset="1" stop-color="#6a260f" />
+            </radialGradient>
+            <radialGradient id="coO" cx=".4" cy=".3" r=".8">
+                <stop offset="0" stop-color="#ffd59a" />
+                <stop offset=".55" stop-color="#ff7a1c" />
+                <stop offset="1" stop-color="#a83a08" />
+            </radialGradient>
+            <radialGradient id="anem" cx=".5" cy=".5" r=".6">
+                <stop offset="0" stop-color="#ffd0e4" />
+                <stop offset="1" stop-color="#d9558f" />
+            </radialGradient>
+            <symbol id="jelly" viewBox="0 0 100 220">
+                <g fill="none" stroke="#6ff5ec" stroke-linecap="round" opacity=".8">
+                    <path d="M30 62C22 100 40 130 28 190" stroke-width="3" />
+                    <path d="M42 64C48 110 34 140 46 210" stroke-width="2" />
+                    <path d="M58 64C52 100 68 140 56 200" stroke-width="3" />
+                    <path d="M70 62C80 100 62 130 74 185" stroke-width="2" />
+                    <path d="M20 58C4 90 12 120 6 150" stroke-width="1.5" />
+                    <path d="M80 58C96 90 90 120 94 150" stroke-width="1.5" />
+                </g>
+                <path d="M8 56C8 8 92 8 92 56C80 66 20 66 8 56Z" fill="url(#jg)" />
+                <path d="M18 52C24 22 76 22 82 52" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3"
+                    stroke-linecap="round" />
+                <ellipse cx="50" cy="58" rx="40" ry="7" fill="#e8fffd" opacity=".55" />
+            </symbol>
+            <symbol id="jellyp" viewBox="0 0 100 220">
+                <g fill="none" stroke="#ffa6c4" stroke-linecap="round" opacity=".8">
+                    <path d="M34 62C28 100 40 130 32 190" stroke-width="3" />
+                    <path d="M50 64C54 110 44 140 52 210" stroke-width="2" />
+                    <path d="M66 62C72 100 60 130 68 185" stroke-width="3" />
+                </g>
+                <path d="M8 56C8 8 92 8 92 56C80 66 20 66 8 56Z" fill="url(#jp)" />
+                <ellipse cx="50" cy="58" rx="40" ry="7" fill="#fff" opacity=".4" />
+            </symbol>
+            <symbol id="diver" viewBox="-12 0 320 130">
+                <path d="M106 58Q68 52 36 40" fill="none" stroke="#06121f" stroke-width="12" stroke-linecap="round" />
+                <path d="M36 40L6 20Q2 36 12 54L40 47Z" fill="url(#fin)" stroke="#4df5ea" stroke-opacity=".45"
+                    stroke-width="1" />
+                <path d="M30 40L12 30M30 43L10 40M30 46L12 50" stroke="#4df5ea" stroke-opacity=".25" fill="none" />
+                <g transform="rotate(-16 150 36)">
+                    <rect x="116" y="24" width="68" height="22" rx="11" fill="url(#tank)" />
+                    <rect x="134" y="24" width="3" height="22" fill="#05505f" opacity=".6" />
+                    <rect x="152" y="24" width="3" height="22" fill="#05505f" opacity=".6" />
+                    <rect x="178" y="29" width="12" height="11" rx="3" fill="#cfd8dc" />
+                    <path d="M122 29Q150 26 176 29" stroke="#fff" stroke-opacity=".7" stroke-width="2" fill="none"
+                        stroke-linecap="round" />
+                </g>
+                <path d="M104 52Q150 38 200 52Q208 63 196 69Q150 72 106 65Z" fill="url(#suit)" />
+                <path d="M114 55Q150 45 192 55" stroke="#4df5ea" stroke-opacity=".55" stroke-width="1.6" fill="none" />
+                <path d="M118 62Q150 58 190 63" stroke="#fff" stroke-opacity=".12" stroke-width="2" fill="none" />
+                <path d="M104 60Q62 74 24 100" fill="none" stroke="#05101c" stroke-width="13" stroke-linecap="round" />
+                <path d="M24 100L-2 78Q-6 100 6 124L30 109Z" fill="url(#fin)" stroke="#4df5ea" stroke-opacity=".5"
+                    stroke-width="1" />
+                <path d="M22 100L2 90M22 104L2 104M22 108L6 116" stroke="#4df5ea" stroke-opacity=".28" fill="none" />
+                <path d="M180 40Q202 28 213 47" stroke="#33495a" stroke-width="3" fill="none" stroke-linecap="round" />
+                <circle cx="214" cy="56" r="12" fill="#05101c" />
+                <path d="M216 48Q230 49 231 58Q224 63 215 59Z" fill="#8ff6f0" opacity=".9" />
+                <path d="M219 51Q225 51 227 55" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" />
+                <path d="M198 58Q226 76 248 62" fill="none" stroke="#05101c" stroke-width="9" stroke-linecap="round" />
+                <circle cx="250" cy="62" r="5.5" fill="#0b2233" />
+                <g fill="none" stroke="#bff" stroke-opacity=".6">
+                    <circle cx="236" cy="38" r="3" />
+                    <circle cx="244" cy="26" r="2" />
+                    <circle cx="240" cy="12" r="4" />
+                </g>
+            </symbol>
+            <symbol id="reefs" viewBox="0 0 1200 230" preserveAspectRatio="none">
+                <path d="M0 230V120C120 90 220 140 340 112S560 90 700 120 920 96 1040 118 1160 100 1200 112V230Z"
+                    fill="url(#rbk)" opacity=".9" />
+                <g fill="none" stroke="url(#kelp)" stroke-width="7" stroke-linecap="round">
+                    <path class="sway" d="M90 230C70 190 110 160 88 110C80 90 96 70 90 50" />
+                    <path class="sway" style="animation-delay:-2s"
+                        d="M110 230C130 200 96 170 118 130C126 110 112 96 118 82" />
+                    <path class="sway" style="animation-delay:-1s"
+                        d="M1130 230C1110 190 1150 160 1128 110C1120 90 1136 70 1130 50" />
+                </g>
+                <g transform="translate(270 232)">
+                    <path d="M0 0L-72 -118Q0 -172 72 -118Z" fill="url(#fan)" opacity=".88" />
+                    <path
+                        d="M0 0L-42 -138M0 0L-14 -152M0 0L14 -152M0 0L42 -138M-22 -62Q0 -78 22 -62M-36 -98Q0 -116 36 -98"
+                        stroke="#ffd6ea" stroke-opacity=".5" fill="none" />
+                </g>
+                <g stroke-linecap="round" fill="none">
+                    <g stroke="url(#cbp)" stroke-width="10">
+                        <path d="M450 232V130M450 175L418 142M450 160L484 120M450 195L486 166M418 142L408 116" />
+                        <path d="M890 232V140M890 180L860 150M890 165L924 130" />
+                    </g>
+                    <g stroke="url(#cbt)" stroke-width="9">
+                        <path d="M170 232V160M170 190L142 164M170 180L198 150" />
+                        <path d="M1000 232C990 200 1020 185 1000 150" />
+                    </g>
+                </g>
+                <g fill="#ffd0f0">
+                    <circle cx="408" cy="114" r="6" />
+                    <circle cx="484" cy="118" r="6" />
+                    <circle cx="450" cy="128" r="6" />
+                    <circle cx="924" cy="128" r="6" />
+                    <circle cx="860" cy="148" r="6" />
+                </g>
+                <g fill="#9dffe8">
+                    <circle cx="142" cy="162" r="5" />
+                    <circle cx="198" cy="148" r="5" />
+                    <circle cx="1000" cy="148" r="5" />
+                </g>
+                <ellipse cx="640" cy="205" rx="84" ry="44" fill="url(#brain)" />
+                <path
+                    d="M590 198Q610 180 630 196T672 192M580 214Q606 200 626 212T676 208M606 184Q626 172 646 182T690 190"
+                    fill="none" stroke="#5a1f0a" stroke-opacity=".4" stroke-width="3" stroke-linecap="round" />
+                <g fill="url(#coO)">
+                    <ellipse cx="1060" cy="196" rx="72" ry="42" />
+                    <circle cx="1030" cy="164" r="28" />
+                    <circle cx="1086" cy="160" r="24" />
+                    <circle cx="1110" cy="194" r="28" />
+                </g>
+                <g fill="url(#tube)">
+                    <rect x="548" y="148" width="26" height="86" rx="12" />
+                    <rect x="760" y="136" width="30" height="98" rx="14" />
+                </g>
+                <g fill="#04283d" opacity=".8">
+                    <ellipse cx="561" cy="150" rx="9" ry="4" />
+                    <ellipse cx="775" cy="138" rx="10" ry="4" />
+                </g>
+                <g transform="translate(830 232)">
+                    <path
+                        d="M-30 0Q-60 -40 -50 -62M-18 0Q-30 -50 -22 -78M0 0Q0 -55 0 -84M18 0Q30 -50 22 -78M30 0Q60 -40 50 -62"
+                        stroke="url(#anem)" stroke-width="7" fill="none" stroke-linecap="round" />
+                    <g fill="#ffe0ee">
+                        <circle cx="-50" cy="-62" r="5" />
+                        <circle cx="-22" cy="-78" r="5" />
+                        <circle cx="0" cy="-84" r="5" />
+                        <circle cx="22" cy="-78" r="5" />
+                        <circle cx="50" cy="-62" r="5" />
+                    </g>
+                </g>
+                <path d="M0 232V205C150 190 300 220 460 206S760 196 920 212 1100 200 1200 208V232Z" fill="url(#sand)" />
+            </symbol>
+        </defs>
+    </svg>
+
+    <div class="rays"></div>
+    <div class="depth" id="depth"></div>
+    <canvas id="fish" aria-hidden="true"></canvas>
+
+    <main>
+        <div class="scene" aria-hidden="true">
+            <div class="jelly j1" data-speed=".12"><svg class="glow" viewBox="0 0 100 220">
+                    <use href="#jelly" />
+                </svg></div>
+            <div class="diver1" data-speed=".2"><svg viewBox="-12 0 320 130">
+                    <use href="#diver" />
+                </svg></div>
+            <div class="jelly j2" data-speed=".3"><svg class="glow" viewBox="0 0 100 220">
+                    <use href="#jelly" />
+                </svg></div>
+            <div class="jelly j3" data-speed=".08"><svg class="glow" viewBox="0 0 100 220">
+                    <use href="#jelly" />
+                </svg></div>
+        </div>
+
+
+        <div class="wrap">
+            <div class="frame" id="home">
+                <nav>
+                    <a href="index.html">Home</a>
+                    <a href="#gallery" class="hide">Gallery</a>
+                    <a href="#scripts" class="hide">Scripts</a>
+                    <a href="#ongoing" class="hide">Ongoing</a>
+                </nav>
+
+
+                <div class="hero">
+                    <div class="center">
+                        <svg class="diver2 glow" viewBox="-12 0 320 130"
+                            style="filter:drop-shadow(0 0 16px rgba(77,245,234,.3))">
+                            <use href="#diver" />
+                        </svg>
+                        <h1>DEEP DIVE</h1>
+                        <p>Explore my designes and creativity.</p>
+                        <div class="ring"></div>
+                        <a class="btn" href="#scripts">Get your feet wet</a>
+                    </div>
+                    <aside>
+                        <div>
+                            <h4>Gallery</h4>
+                        </div>
+                        <div>
+                            <h4>Explore my recent hiking trips</h4>
+                        </div>
+                        <div>
+                            <h4>Scripts &amp; Stories</h4>
+                            <p>A glimpse into my writing.</p>
+                        </div>
+                        <div>
+                            <h4>More ongoing work</h4>
+                            <p>Logos, branding, and other design work.</p>
+                        </div>
+                    </aside>
+                </div>
+
+                <section id="scripts">
+                    <h2>Scripts &amp; Stories</h2>
+                    <p>Drafts and short pieces I write for fun.</p>
+
+                    <div class="cards">
+
+                        <div class="card rv"><b>Script</b>
+                            <h3>Last Chai</h3>
+                            <pre class="script">
+Rain hammers a tin roof. Julian wipes a spotless counter. A STRANGER enters, soaked through.
+
+STRANGER: One tea. And a favour.
+JULIAN: Tea I sell. Favours I stopped selling years ago.
+
+The Stranger slides a small brass key
+across the counter.
+
+STRANGER: Then it's lucky this belongs to you.
+Julian stares at the key. The kettle begins to scream.A black cat enters through the window soaked wet.
+
+CUT TO BLACK.
+            </pre>
+                        </div>
+
+                        <div class="card rv"><b>Script</b>
+                            <h3>The Lift</h3>
+                            <pre class="script">
+MEERA presses "12". The doors begin to close. A hand stops them. Shyam steps in, holding two coffees.
+
+SHYAM: You're on twelve? I'm on twelve.
+MEERA: There's no twelfth floor.
+
+They both look at the panel. The button
+for "12" glows softly.
+
+SHYAM: ...Then where are we going?
+
+The lift hums and begins to rise.
+            </pre>
+                        </div>
+
+                        <div class="card rv"><b>Story</b>
+                            <h3>Monsoon Letter</h3>
+                            <div class="story">
+                                <p>The letter arrived at the wrong house, as it had for eleven years. Mrs. Sharlet
+                                    always
+                                    walked it down the lane herself, because the right house belonged to a man who never
+                                    answered his door.</p>
+                                <p>This time the envelope was thicker. This time, when she knocked, the door opened.</p>
+                                <p>"I was wondering," he said, "when you'd finally stop delivering my mail and start
+                                    coming in for tea."</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section id="gallery">
+                    <h2 class="rv">Gallery</h2>
+                    <p class="lead rv">Moments from the blue. Move your cursor and watch the fish follow.</p>
+
+                    <!-- Part 1: Logos -->
+                    <h3 class="sub rv">My Logos</h3>
+                    <p class="sub-lead rv">Brand marks I designed from scratch.</p>
+                    <div class="gal gal-logos">
+                        <div class="tile rv"><img src="assets/cafe Logo.jpg" alt="Logo design 1"
+                                loading="lazy"><span>Logo One</span></div>
+                        <div class="tile rv"><img src="assets/funky Logo.jpg" alt="Logo design 2"
+                                loading="lazy"><span>Logo Two</span></div>
+                        <div class="tile rv"><img src="assets/JustSnug Logo.png" alt="Logo design 3"
+                                loading="lazy"><span>Logo Three</span></div>
+                        <div class="tile rv"><img src="assets/aura Logo.jpg" alt="Logo design 4"
+                                loading="lazy"><span>Logo Four</span></div>
+                    </div>
+
+                    <!-- Part 2: Hiking -->
+                    <h3 class="sub rv">Hiking Trails</h3>
+                    <p class="sub-lead rv">Peaks, forests and trails I've walked.</p>
+                    <div class="gal gal-hiking">
+                        <div class="tile rv"><img src="assets/camp.jpeg" alt="Hiking photo 1" loading="lazy"><span>Trail
+                                One</span></div>
+                        <div class="tile rv"><img src="assets/light.jpeg" alt="Hiking photo 2"
+                                loading="lazy"><span>Trail Two</span></div>
+                        <div class="tile rv"><img src="assets/look.jpeg" alt="Hiking photo 3" loading="lazy"><span>Trail
+                                Three</span></div>
+                        <div class="tile rv"><img src="assets/trek.jpeg" alt="Hiking photo 4" loading="lazy"><span>Trail
+                                Four</span></div>
+                    </div>
+                </section>
+
+                <section id="ongoing">
+                    <h2 class="rv">Ongoing Work</h2>
+                    <p class="lead rv">What I'm building right now and what's coming next.</p>
+
+                    <div class="work">
+                        <article class="work-card rv">
+                            <span class="badge live">In Progress</span>
+                            <h3>Mobile Apps</h3>
+                            <p>Cross-platform apps built with FlutterFlow, with a focus on clean UI and smooth everyday
+                                use.</p>
+                            <ul>
+                                <li>NexStay / Post booking assistance app</li>
+                                <li>Aaranya / E-com app</li>
+                                <li>Manassu / Mental Health app</li>
+                            </ul>
+                        </article>
+
+                        <article class="work-card rv">
+                            <span class="badge live">In Progress</span>
+                            <h3>Web Projects</h3>
+                            <p>Websites and web apps built with Django and PostgreSQL, from dashboards to client sites.
+                            </p>
+                            <ul>
+                                <li>Aaranya</li>
+                                <li>Manassu</li>
+                            </ul>
+                        </article>
+
+                        <article class="work-card rv">
+                            <span class="badge live">In Progress</span>
+                            <h3>Designs &amp; Books</h3>
+                            <p>New logo concepts and illustrated colouring books, being prepared for publishing.</p>
+                            <ul>
+                                <li>The black cat knows everything</li>
+                                <li>The art of noticing</li>
+                            </ul>
+                        </article>
+
+                        <article class="work-card rv">
+                            <span class="badge soon">Coming Soon</span>
+                            <h3>Upcoming</h3>
+                            <p>Things on the horizon that I'm planning and sketching out.</p>
+                            <ul>
+                                <li>More freelance projects</li>
+                            
+                            </ul>
+                        </article>
+                    </div>
+                </section>
+
+                <footer id="footer">
+                    <p>© 2026 Deep Blue Dive · Breathe slow, swim on.</p>
+                    <svg class="reef" viewBox="0 0 1200 230">
+                        <use href="#reefs" />
+                    </svg>
+                </footer>
+    </main>
+
+    <script src="js/other.js"></script>
+</body>
+
+</html>

@@ -76,3 +76,4 @@ document.querySelectorAll(".powerbi-carousel").forEach((carousel) => {
 
   showSlide(0);
 });
+
